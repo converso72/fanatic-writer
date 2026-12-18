@@ -12,6 +12,8 @@
 ![Electron](https://img.shields.io/badge/Electron-React%20%2B%20Milkdown-47848F)
 ![Markdown](https://img.shields.io/badge/Markdown-WYSIWYG-black)
 
+<img src="assets/fanatic-writer.webp" alt="A fanatic writer typing at a 90s PC with a CRT monitor" width="820">
+
 </div>
 
 ---
