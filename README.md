@@ -2,13 +2,13 @@
 
 # ✒️ Fanatic Writer
 
-### Para escritores compulsivos. Para adictos a la ficción.
+### For compulsive writers. For fiction addicts.
 
-*Un editor minimalista y poderoso que hace lo que necesitas.*
-*Nada más. Nada menos. Solo tú y la página.*
+*A minimalist, powerful editor that does what you need.*
+*Nothing more. Nothing less. Just you and the page.*
 
-![Version](https://img.shields.io/badge/versión-0.1.0-blue)
-![Platform](https://img.shields.io/badge/plataforma-Windows-lightgrey)
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 ![Electron](https://img.shields.io/badge/Electron-React%20%2B%20Milkdown-47848F)
 ![Markdown](https://img.shields.io/badge/Markdown-WYSIWYG-black)
 
@@ -16,51 +16,51 @@
 
 ---
 
-Hay escritores que escriben cuando pueden.
-Y hay escritores que escriben porque **no pueden no hacerlo**.
+Some writers write when they can.
+Others write because **they can't not write**.
 
-Fanatic Writer nació para los segundos: los que abren el documento a las tres de la mañana, los que llevan tres novelas en la cabeza y una en el disco duro, los que necesitan que la herramienta desaparezca para que aparezca la historia.
+Fanatic Writer was born for the second kind: the ones who open the document at three in the morning, who carry three novels in their head and one on their hard drive, who need the tool to disappear so the story can appear.
 
-Sin menús infinitos. Sin distracciones. Sin pedir permiso.
-Abres, escribes, guardas. La ficción manda.
+No endless menus. No distractions. No asking for permission.
+Open, write, save. Fiction is in charge.
 
-## 🖋️ Lo que hace
+## 🖋️ What it does
 
-- **Markdown WYSIWYG** — escribes con formato y ves el formato. La sintaxis se esconde, la historia no.
-- **Vista dividida** — dos documentos lado a lado, separados por una línea, como debe ser: el capítulo y tus notas, el borrador y la versión buena. `Ctrl+\`
-- **Organize Files** — árbol de tu carpeta en el panel lateral, con subcarpetas desplegables, y pestaña de esquema con los encabezados del documento.
-- **Exportar a PDF, ODT y DOCX** — del borrador al documento serio en un clic. PDF en A4 sin interfaz; ODT y DOCX vía [Pandoc](https://pandoc.org), con estilos de verdad.
-- **Buscar y reemplazar** — `Ctrl+F` y `Ctrl+H`, con contador de coincidencias.
-- **Zoom por documento** — `Ctrl +`, `Ctrl −` (también en el teclado numérico) y `Ctrl` + rueda del ratón. Cada panel guarda su tamaño de letra.
-- **Autoguardado** — cada 30 segundos, en silencio. Que un corte de luz no te robe un capítulo.
-- **Contador de palabras y caracteres** — porque todo adicto cuenta su dosis.
-- **Acentos sin drama** — detecta archivos antiguos en Windows-1252 y los lee bien; al guardar, quedan en UTF-8.
-- **Modo oscuro** — para las sesiones nocturnas, que son las mejores.
+- **WYSIWYG Markdown** — you write with formatting and you see the formatting. The syntax hides; the story doesn't.
+- **Split view** — two documents side by side, separated by a line, as it should be: the chapter and your notes, the draft and the good version. `Ctrl+\`
+- **Organize Files** — your folder tree in the sidebar, with expandable subfolders, plus an outline tab with the document's headings.
+- **Export to PDF, ODT and DOCX** — from draft to serious document in one click. A4 PDF without the interface; ODT and DOCX via [Pandoc](https://pandoc.org), with real styles.
+- **Find and replace** — `Ctrl+F` and `Ctrl+H`, with a match counter.
+- **Per-document zoom** — `Ctrl +`, `Ctrl −` (numpad included) and `Ctrl` + mouse wheel. Each pane remembers its font size.
+- **Autosave** — every 30 seconds, silently. A power cut shouldn't steal a chapter.
+- **Word and character counter** — because every addict counts their dose.
+- **Accents without drama** — detects legacy Windows-1252 files and reads them correctly; on save, they become UTF-8.
+- **Dark mode** — for the night sessions, which are the best ones.
 
-## ⌨️ Atajos
+## ⌨️ Shortcuts
 
-| Atajo | Acción |
+| Shortcut | Action |
 |---|---|
-| `Ctrl+N` | Nuevo documento |
-| `Ctrl+O` | Abrir |
-| `Ctrl+S` | Guardar |
-| `Ctrl+\` | Dividir vista |
-| `Ctrl+F` / `Ctrl+H` | Buscar / Reemplazar |
-| `Ctrl +` / `Ctrl −` / `Ctrl+0` | Zoom del documento |
-| `Ctrl` + rueda | Zoom con el ratón |
-| `Ctrl+Mayús+P` | Exportar a PDF |
+| `Ctrl+N` | New document |
+| `Ctrl+O` | Open |
+| `Ctrl+S` | Save |
+| `Ctrl+\` | Split view |
+| `Ctrl+F` / `Ctrl+H` | Find / Replace |
+| `Ctrl +` / `Ctrl −` / `Ctrl+0` | Document zoom |
+| `Ctrl` + wheel | Zoom with the mouse |
+| `Ctrl+Shift+P` | Export to PDF |
 
-## 🚀 Ejecutar
+## 🚀 Run it
 
 ```bash
 npm install
-npm run electron:dev     # desarrollo
-npm run electron:build   # instalador para Windows en dist/
+npm run electron:dev     # development
+npm run electron:build   # Windows installer in dist/
 ```
 
-> La exportación a ODT/DOCX usa Pandoc si está instalado en el sistema.
+> ODT/DOCX export uses Pandoc if it's installed on your system.
 
-## 🧰 Tecnología
+## 🧰 Tech
 
 Electron · React · TypeScript · Milkdown (ProseMirror) · Tailwind CSS · Vite
 
@@ -68,8 +68,8 @@ Electron · React · TypeScript · Milkdown (ProseMirror) · Tailwind CSS · Vit
 
 <div align="center">
 
-*Escribe como si no pudieras parar.*
-*Porque no puedes.*
+*Write like you can't stop.*
+*Because you can't.*
 
 **Fanatic Writer** ✒️
 
